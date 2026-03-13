@@ -1,0 +1,110 @@
+@import './vars.css';
+
+.component {
+    background-color: var(--spotlight-input-bg);
+    box-shadow: var(--spotlight-input-shadow);
+}
+
+.component:hover:not(.disabled):not(.focused) {
+    box-shadow:
+        var(--spotlight-input-shadow),
+        0 0 0 1px var(--spotlight-input-divider-color);
+}
+
+.component.focused {
+    box-shadow: var(--spotlight-input-shadow);
+}
+
+.component::after {
+    background: conic-gradient(
+        from var(--shimmer-angle),
+        color-mix(in srgb, var(--spotlight-input-shimmer-color) 15%, transparent) 0%,
+        color-mix(in srgb, var(--spotlight-input-shimmer-color) 20%, transparent) 10%,
+        color-mix(in srgb, var(--spotlight-input-shimmer-color) 35%, transparent) 20%,
+        color-mix(in srgb, var(--spotlight-input-shimmer-color) 55%, transparent) 30%,
+        color-mix(in srgb, var(--spotlight-input-shimmer-color) 70%, transparent) 40%,
+        color-mix(in srgb, var(--spotlight-input-shimmer-color) 75%, transparent) 50%,
+        color-mix(in srgb, var(--spotlight-input-shimmer-color) 70%, transparent) 60%,
+        color-mix(in srgb, var(--spotlight-input-shimmer-color) 55%, transparent) 70%,
+        color-mix(in srgb, var(--spotlight-input-shimmer-color) 35%, transparent) 80%,
+        color-mix(in srgb, var(--spotlight-input-shimmer-color) 20%, transparent) 90%,
+        color-mix(in srgb, var(--spotlight-input-shimmer-color) 15%, transparent) 100%
+    );
+}
+
+/* ERROR STATE */
+
+.hasError {
+    box-shadow: var(--spotlight-input-error-shadow);
+}
+
+/* DISABLED STATE */
+
+.disabled {
+    background-color: var(--spotlight-input-disabled-bg);
+    box-shadow: none;
+    opacity: var(--spotlight-input-disabled-opacity);
+}
+
+/* Input text */
+
+.input {
+    color: var(--spotlight-input-color);
+    caret-color: var(--spotlight-input-caret-color);
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+.input:-webkit-autofill {
+    -webkit-text-fill-color: var(--spotlight-input-color);
+}
+
+.input::placeholder {
+    color: var(--spotlight-input-placeholder-color);
+}
+
+/* FOCUS STATE */
+
+.input:focus::placeholder {
+    color: var(--spotlight-input-focus-placeholder-color);
+}
+
+/* DISABLED STATE */
+
+.input:disabled {
+    color: var(--spotlight-input-disabled-color);
+    -webkit-text-fill-color: var(--spotlight-input-disabled-color);
+}
+
+/* ERROR STATE */
+
+.error {
+    color: var(--spotlight-input-error-color);
+    caret-color: var(--spotlight-input-error-color);
+}
+
+/* Clear icon */
+
+.clearIcon {
+    color: var(--spotlight-input-clear-color);
+}
+
+.clearIcon:hover {
+    color: var(--spotlight-input-clear-hover-color);
+}
+
+/* Divider */
+
+.divider {
+    background-color: var(--spotlight-input-divider-color);
+}
+
+/* Submit button */
+
+.submitButton {
+    background-color: var(--spotlight-input-submit-bg);
+    color: var(--spotlight-input-submit-color);
+}
+
+.submitButton:hover {
+    background-color: var(--spotlight-input-submit-hover-bg);
+}

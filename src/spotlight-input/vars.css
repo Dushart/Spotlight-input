@@ -1,0 +1,48 @@
+@import '@alfalab/core-components-vars/src/colors-indigo.css';
+@import '@alfalab/core-components-vars/src/border-radius.css';
+@import '@alfalab/core-components-vars/src/gaps.css';
+@import '@alfalab/core-components-vars/src/common.css';
+@import '@alfalab/core-components-vars/src/typography-vars.css';
+
+:root {
+    /* field */
+    --spotlight-input-bg: var(--color-light-bg-primary);
+    --spotlight-input-shadow: 0 0 20px 0 rgba(73, 0, 255, 0.05);
+    --spotlight-input-border-radius: var(--border-radius-20);
+    --spotlight-input-height: var(--size-xl-height);
+    --spotlight-input-padding-x: var(--gap-20);
+
+    /* text */
+    --spotlight-input-color: var(--color-light-text-primary);
+    --spotlight-input-placeholder-color: var(--color-light-text-secondary);
+    --spotlight-input-caret-color: var(--color-light-neutral-translucent-1300);
+
+    /* focus */
+    --spotlight-input-focus-shadow: 0 0 0 2px var(--decorative-indigo, #897EFF);
+    --spotlight-input-focus-placeholder-color: var(--color-light-text-tertiary);
+
+    /* disabled */
+    --spotlight-input-disabled-color: var(--color-light-text-tertiary);
+    --spotlight-input-disabled-bg: var(--color-light-bg-secondary);
+    --spotlight-input-disabled-opacity: 0.6;
+
+    /* error */
+    --spotlight-input-error-shadow: 0 0 0 2px var(--color-light-graphic-negative);
+    --spotlight-input-error-color: var(--color-light-text-primary);
+
+    /* clear button */
+    --spotlight-input-clear-color: var(--color-light-graphic-tertiary);
+    --spotlight-input-clear-hover-color: var(--color-light-graphic-primary);
+
+    /* submit button */
+    --spotlight-input-submit-bg: var(--decorative-indigo, #897EFF);
+    --spotlight-input-submit-hover-bg: color-mix(in srgb, var(--decorative-indigo, #897EFF) 85%, black);
+    --spotlight-input-submit-color: var(--color-light-text-primary-inverted);
+    --spotlight-input-submit-size: 36px;
+
+    /* divider */
+    --spotlight-input-divider-color: var(--color-light-border-secondary);
+
+    /* shimmer */
+    --spotlight-input-shimmer-color: var(--decorative-indigo, #897EFF);
+}
